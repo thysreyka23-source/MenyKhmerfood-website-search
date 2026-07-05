@@ -1,0 +1,136 @@
+ *{
+   margin:0; padding:0; box-sizing: border-box;
+ }
+ .header{
+   width: 100%;
+   background-image: linear-gradient(#2b2b2b);
+ }
+ .navbar-brand{color:brown!important;}
+ .nav-link{color:brown !important;}
+ .nav-link:hover{color: #2b2b2b!important;}
+.fontkhmer{
+   font-family: Angkor;
+}
+.Welcome{
+   font-size: 15px;
+}
+.AhmoktitleKhmer{
+   font-family:Kantumruy Pro ;
+}
+.AhmoktitleEng{
+   font-family: sans-serif;
+}
+
+.lead{
+    font-size: 20px;
+    font-family: Kantumruy Pro;
+    color: black;
+    text-align: left;
+    margin-left: 40px;
+    border-top: 100px;
+}
+ .img1{
+    float: right;
+    text-align: center;
+    width: 100%;
+ }
+ .img2{
+   font-size: 100%;
+   border-top: 100px;
+   width: 100%;
+}
+ 
+ .img42{
+    float: left;
+    text-align: center;
+    width: 100%;
+ }
+ .img5{
+    float: right;
+    text-align: center;
+    width: 100%;
+ }
+ .text-body-secondary{
+    font-family:sans-serif;
+ }
+ .card{
+    width: 100%;
+ }
+ .fw-normal{
+   font-size: 20px;
+   font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+ }
+ .KEOMENU {
+  height: 100px;
+  border-radius: 50%;   
+}
+.logo{
+   width: 200px;
+   height: 100%;
+}
+
+  * { box-sizing: border-box; }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+    background: #faf8f5;
+    color: #2b2b2b;
+  }
+
+
+  /* FIX #1: flex moved here, to the parent that holds all 4 cards */
+  .container {
+    display: flex;
+    flex-wrap: wrap;          /* lets cards drop to 2-per-row, then 1-per-row on small screens */
+    justify-content: center;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  /* each card just needs a share of the row, not its own flex layout */
+  .w3-quarter {
+    flex: 1 1 220px;          /* grow/shrink, but prefer ~220px wide */
+    max-width: 260px;
+    text-align: center;
+  }
+
+  /* FIX #2: image is sized by its OWN card (100%), with a fixed height
+     so every photo ends up the same size regardless of its original shape */
+  .w3-quarter img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;        /* crops instead of stretching/distorting */
+    border-radius: 6px;
+    display: block;
+    
+  }
+
+  .w3-quarter h3 {
+    font-family: Angkor;
+    font-size: 16px;
+    margin: 12px 0 6px;
+  }
+
+  .w3-quarter p {
+    font-family: Kantumruy Pro;
+    font-size: 13px;
+    color: #555;
+    line-height: 1.4;
+    margin: 4px 0;
+  }
+  .fixed-nav {
+  position: fixed;   /* This keeps it locked in place */
+  top: 0;            /* Push it to the exact top of the screen */
+  left: 0;
+  width: 100%;       /* Make it stretch all the way across */
+  background-color: #333;
+  z-index: 1000;     /* Ensures it stays on top of other content */
+}
+
+/* IMPORTANT BODY PADDING */
+body {
+  padding-top: 60px; /* Adjust this to match the height of your navbar */
+}
+
